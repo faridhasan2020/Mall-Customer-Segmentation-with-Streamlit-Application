@@ -57,7 +57,8 @@ Inertia is the sum of squared distances from each point to its cluster centroid.
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/mall-customer-segmentation.git
+git clone https://github.com/faridhasan07/Mall-Customer-Segmentation-with-Streamlit-Application
+.git
 cd mall-customer-segmentation
 pip install -r requirements.txt
 ```
