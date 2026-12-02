@@ -1,5 +1,5 @@
 # Mall Customer Segmentation Project - [Md. Farid Hasan]
 
-**GitHub Repository:** https://github.com/faridhasan007/mall-customer-segmentation
+**GitHub Repository:** https://github.com/faridhasan007/Mall-Segmentation-with-Streamlit-Application.git
 
-**Live Streamlit Application:** https://customersegmentation.streamlit.app
+**Live Streamlit Application:** https://mallsegmentationfarid.streamlit.app
