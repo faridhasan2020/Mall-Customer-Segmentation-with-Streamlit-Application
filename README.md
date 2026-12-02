@@ -48,7 +48,7 @@ Inertia is the sum of squared distances from each point to its cluster centroid.
 
 ## Streamlit Application
 
-**Live App:** [https://your-app-name.streamlit.app](https://customersegmentation.streamlit.app)
+**Live App:** [https://mallsegmentationfarid.streamlit.app]
 
 ### Screenshot
 
