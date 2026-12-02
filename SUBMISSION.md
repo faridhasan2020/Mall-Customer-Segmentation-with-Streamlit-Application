@@ -1,4 +1,4 @@
-# Mall Customer Segmentation Project - [Your Name]
+# Mall Customer Segmentation Project - [Md. Farid Hasan]
 
 **GitHub Repository:** https://github.com/faridhasan007/mall-customer-segmentation
 
